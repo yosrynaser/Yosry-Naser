@@ -27,8 +27,6 @@ I'm a cybersecurity engineer focused on defensive security. I work on monitoring
 
 ## Tools & Technologies
 
-## Tools & Technologies
-
 ![IBM QRadar](https://img.shields.io/badge/IBM%20QRadar-052FAD?style=for-the-badge&logo=ibm&logoColor=white)
 ![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
